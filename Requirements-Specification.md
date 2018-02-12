@@ -1,7 +1,5 @@
 Use Cases:
 
-For the USER:
-
 [USER SETUP]
 
 A user can be both task poster and provider.
@@ -15,6 +13,7 @@ A user has a unique username, password and email (required for registration).
 A user can post a new task.
 * Task requires a title (maximum 30, minimum 1). Initial task status set as "REQUIRED".
 * Optional: Task Description (maximum 500), Photos (one photo < 65536 bytes), Geo-location.
+* A user can click on a location of the map to specify the task location.
 
 A user can view/edit/delete his or her posted tasks and provided tasks on separate pages.
 * A user can add/edit/delete ONLY requested or bidded tasks offline.
@@ -26,10 +25,15 @@ A user can set the status of an assigned task to "REQUESTED" if the task is not 
 [INTERACTIONS WITH OTHER USERS]
 
 A user is able to view other users information as well as the tasks they've posted or provided.
-A user is able to search for tasks that are requested or bidded.
+
+A user is able to SEARCH for tasks that are requested or bidded.
 * Any results that contain the search keyword is displayed, in order of date.
 * Results only show task title and status. 
-A user is only able to view photos attached to a task when the task is clicked on.
+* Only able to view description, photos and geo-location attached to a task when the task is clicked on.
+
+A user is able to use the NEARBY function to view all requested/bidded tasks within 5km from a map view.
+* The map view automatically displays the task title and status (requested/bidded).
+* Only able to view description and photos attached to a task when the task is clicked on.
 
 A user is able to place or remove a bid on any requested or bidded task.
 A user is able to receive notifications when someone **places** a bid on their requested/bidded task.
