@@ -11,3 +11,6 @@ An user who provides a service/task for a task requester.
 
 # References
 [Distance Calculation](https://www.movable-type.co.uk/scripts/latlong.html)
+
+# License
+(stub)
