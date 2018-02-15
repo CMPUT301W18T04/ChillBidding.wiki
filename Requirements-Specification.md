@@ -1,4 +1,4 @@
-Draft Use Cases:
+# Draft Use Cases
 
 [USER SETUP]
 
@@ -41,6 +41,7 @@ A user is able to accept or delete any bid on their bidded task.
 * If bid is accepted, other bids on that task automatically cleared.
 * If bid is accepted, it can't be deleted.
 
+# Use Cases
 ##### Use Case:  Template
 |  Category | Description |   
 |---|---|  
