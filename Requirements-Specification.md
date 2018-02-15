@@ -58,7 +58,7 @@ A user is able to accept or delete any bid on their bidded task.
 ### Use Case:  01.01 (Name)
 
 US 01.01.01
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+As a task requester, I want to add a task to my list of tasks, each denoted with a title, brief description, and initial status: requested.
 
 US 01.01.02 (added 2018-02-14)
 As a task requester, I want the maximum length of the task title to be at least 30 characters.
@@ -69,11 +69,11 @@ As a task requester, I want the maximum length of the task description to be at 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Goal** | Add a task |
+| **Trigger** | User has a task they want to add to the list |
+| **PreCondition** | User knows title, description and status |
+| **PostCondition**| Tasks is added to the list of tasks|
+| **Flow** | 1. User indicates that they would like to add a task  | 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
 | **Extends** | |
