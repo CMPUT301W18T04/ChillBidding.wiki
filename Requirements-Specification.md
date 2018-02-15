@@ -40,3 +40,17 @@ A user is able to receive notifications when someone **places** a bid on their r
 A user is able to accept or delete any bid on their bidded task.
 * If bid is accepted, other bids on that task automatically cleared.
 * If bid is accepted, it can't be deleted.
+
+##### Use Case:  Template
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** | |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
