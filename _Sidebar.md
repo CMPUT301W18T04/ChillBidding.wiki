@@ -1,10 +1,10 @@
 # Team Members
-- Aswin Rao
-- Djellza Neziri
-- Gefei Hou
-- Helen ZhiXiao Zhao
-- Weichen Wang
-- Sarah Shimizu
+- Aswin Rao (aswin)
+- Djellza Neziri (neziri)
+- Carl Hou (ghou)
+- Helen ZhiXiao Zhao (zhixiao)
+- Milton Wang (weichen1)
+- Sarah Shimizu (sshimizu)
 
 ***
 [User Story](https://github.com/CMPUT301W18T04/AngryBidding/wiki/User-Story)
