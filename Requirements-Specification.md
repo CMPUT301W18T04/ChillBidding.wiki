@@ -42,16 +42,16 @@ A user is able to accept or delete any bid on their bidded task.
 * If bid is accepted, it can't be deleted.
 
 # Use Cases
-1. [Task Basics](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#task-basics)
-2. [Task Details](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#task-details)
-3. [User Profile](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#user-profile)
-4. [Searching](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#searching)
-5. [Task Bidding](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#task-bidding)
-6. [Task Assigned](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#task-assigned)
-7. [Task Done](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#task-done)
-8. [Offline Behavior](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#offline-behavior)
-9. [Photographs](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#photographs)
-10. [Geolocation and Maps](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Requirements-Specification/#geolocation-and-maps)
+1. [Task Basics](#task-basics)
+2. [Task Details](#task-details)
+3. [User Profile](#user-profile)
+4. [Searching](#searching)
+5. [Task Bidding](#task-bidding)
+6. [Task Assigned](#task-assigned)
+7. [Task Done](#task-done)
+8. [Offline Behavior](#offline-behavior)
+9. [Photographs](#photographs)
+10. [Geolocation and Maps](#geolocation-and-maps)
 
 # Task Basics
 
