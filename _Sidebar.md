@@ -3,8 +3,8 @@
 - Djellza Neziri
 - Gefei Hou
 - Helen ZhiXiao Zhao
-- Milton Wang
-- Shimizu Sarah
+- Weichen Wang
+- Sarah Shimizu
 
 ***
 [User Story](https://github.com/CMPUT301W18T04/AngryBidding/wiki/User-Story)
