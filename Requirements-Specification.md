@@ -236,6 +236,9 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 US 04.01.01
 As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
 
+US 04.02.01
+As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
+
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |Task provider|
@@ -249,78 +252,60 @@ As a task provider, I want to specify a set of keywords, and search for all task
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  04.02 (Name)
-
-US 04.02.01
-As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
-
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
-| **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-
 # Task Bidding
 
-### Use Case:  05.01 (Name)
+### Use Case:  05.01 (Task Bidding)
 
 US 05.01.01
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
+| **Participating Actors** | Task Provider |
+| **Goal** | To make a bid on a task |
 | **Trigger** | |
-| **PreCondition** | |
+| **PreCondition** | Task Provider found a task to bid on |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** | 1. Open task detail screen for the chosen task <br> 2. Select bid option <br> 3. Enter a monetary value as bid <br> 4. Submit bid | 
+| **Exceptions** | 3.1 Illegal values will be rejected | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  05.02 (Name)
+### Use Case:  05.02 (List Bidded Task)
 
 US 05.02.01
 As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
+| **Participating Actors** | Task Provider |
+| **Goal** | Display tasks that have been bidded by the provider |
 | **Trigger** | |
 | **PreCondition** | |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** | 1. Open History Fragment <br> 2. Select Bidded tab <br> 3. View bidded tasks | 
+| **Exceptions** | 3.1 If no task has been bidded by the provider, a message shall be displayed and indicate empty. | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  05.03 (Name)
+### Use Case:  05.03 (Task Bid Notification)
 
 US 05.03.01
 As a task requester, I want to be notified of a bid on my tasks.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** | Task Requester|
 | **Goal** | |
-| **Trigger** | |
+| **Trigger** | Provider bids on a task |
 | **PreCondition** | |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** | 1. Send a notification to the requester after bid has been added <br> 2. Requester opens notification <br> 3. Task detail screen will be shown which the newly added bit | 
+| **Exceptions** | | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Task Bidding |
 | **Related Artifacts** |  |
 
 ### Use Case:  05.04 (Name)
