@@ -236,9 +236,6 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 US 04.01.01
 As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
 
-US 04.02.01
-As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
-
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |Task provider|
@@ -252,60 +249,78 @@ As a task provider, I want search results to show each task with its task reques
 | **Extends** | |
 | **Related Artifacts** |  |
 
+### Use Case:  04.02 (Search results for tasks)
+
+US 04.02.01
+As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |Task provider, task requester|
+| **Goal** |Obtain the details of all the tasks from the result of the search|
+| **Trigger** |The task provider wants to see the details of all the tasks from the search|
+| **PreCondition** |The search had results|
+| **PostCondition**|The results are shown in the screen|
+| **Flow** |1.User clicks on the tasks they want to see the details of<br>2.User goes to the Task Detail activity<br>3.User receives the details of the requester username, title, status, and the lowest bid| 
+| **Exceptions** |1. There aren't any tasks to show since the search didn't return any results| 
+| **Includes**|Search keyword|
+| **Extends** | |
+| **Related Artifacts** |  |
+
 # Task Bidding
 
-### Use Case:  05.01 (Task Bidding)
+### Use Case:  05.01 (Make a bid)
 
 US 05.01.01
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Task Provider |
-| **Goal** | To make a bid on a task |
-| **Trigger** | |
-| **PreCondition** | Task Provider found a task to bid on |
-| **PostCondition**| |
-| **Flow** | 1. Open task detail screen for the chosen task <br> 2. Select bid option <br> 3. Enter a monetary value as bid <br> 4. Submit bid | 
-| **Exceptions** | 3.1 Illegal values will be rejected | 
+| **Participating Actors** |Task provider|
+| **Goal** |Make a bid on a task|
+| **Trigger** |The tasks provider wants to make a bid, using  a monetary amount|
+| **PreCondition** |1.The task provider should know beforehand which task they want to bid on|
+| **PostCondition**|The task provider will make a bid|
+| **Flow** || 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  05.02 (List Bidded Task)
+### Use Case:  05.02 (List of bidded tasks)
 
 US 05.02.01
 As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Task Provider |
-| **Goal** | Display tasks that have been bidded by the provider |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. Open History Fragment <br> 2. Select Bidded tab <br> 3. View bidded tasks | 
-| **Exceptions** | 3.1 If no task has been bidded by the provider, a message shall be displayed and indicate empty. | 
+| **Participating Actors** |Task provider, task requester|
+| **Goal** |The task provider will be able to view a list of tasks that they have bidded on, along with the task requester information and the bids made on the task|
+| **Trigger** |Task requester wants to view the list of tasks they have bidded on|
+| **PreCondition** |Task requester has bidded on tasks|
+| **PostCondition**|The list of tasks the task provider has bidded on will be shown in the screen|
+| **Flow** || 
+| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  05.03 (Task Bid Notification)
+### Use Case:  05.03 (New Bid Notification)
 
 US 05.03.01
 As a task requester, I want to be notified of a bid on my tasks.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Task Requester|
-| **Goal** | |
-| **Trigger** | Provider bids on a task |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. Send a notification to the requester after bid has been added <br> 2. Requester opens notification <br> 3. Task detail screen will be shown which the newly added bit | 
-| **Exceptions** | | 
+| **Participating Actors** |Task requester|
+| **Goal** |Receive a notification when someone makes a bid on one of the tasks|
+| **Trigger** |Task requester wants to know if someone made a bid on their tasks|
+| **PreCondition** |The task requester must have posted a task|
+| **PostCondition**|The system will send a notification message to the task requester when a new bid is made|
+| **Flow** || 
+| **Exceptions** || 
 | **Includes**| |
-| **Extends** | Task Bidding |
+| **Extends** | |
 | **Related Artifacts** |  |
 
 ### Use Case:  05.04 (Name)
@@ -313,7 +328,7 @@ As a task requester, I want to be notified of a bid on my tasks.
 US 05.04.01
 As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 
-|  Category | Description |   
+|  Category |Task requester|   
 |---|---|  
 | **Participating Actors** | User |
 | **Goal** | |
@@ -331,7 +346,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 US 05.05.01
 As a task requester, I want to view the bids on one of my tasks.
 
-|  Category | Description |   
+|  Category |Task requester|   
 |---|---|  
 | **Participating Actors** | User |
 | **Goal** | |
@@ -351,7 +366,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** |Task requester|
 | **Goal** | |
 | **Trigger** | |
 | **PreCondition** | |
@@ -369,7 +384,7 @@ As a task requester, I want to decline a bid on one of my tasks.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** |Task requester|
 | **Goal** | |
 | **Trigger** | |
 | **PreCondition** | |
@@ -389,7 +404,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** |Task provider, task requester|
 | **Goal** | |
 | **Trigger** | |
 | **PreCondition** | |
@@ -407,7 +422,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** |Task requester, task provider|
 | **Goal** | |
 | **Trigger** | |
 | **PreCondition** | |
@@ -427,7 +442,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** |Task requester|
 | **Goal** | |
 | **Trigger** | |
 | **PreCondition** | |
@@ -445,7 +460,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** | User requester|
 | **Goal** | |
 | **Trigger** | |
 | **PreCondition** | |
@@ -478,28 +493,25 @@ As a task requester, I want to add or edit tasks while off the network, and have
 
 # Photographs
 
-### Use Case:  09.01 (Add Task Image)
+### Use Case:  09.01 (Name)
 
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
-US 09.03.01
-As a sys admin, I want each photograph to be under 65536 bytes in size.
-
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Task Requester / sys admin |
-| **Goal** | Attach image to a task |
-| **Trigger** |  |
-| **PreCondition** | Requester already has a photo they want to be uploaded |
+| **Participating Actors** | User |
+| **Goal** | |
+| **Trigger** | |
+| **PreCondition** | |
 | **PostCondition**| |
-| **Flow** | 1. Click on add image <br> 2. Select a image from Gallery <br> 3. Image resizes to fit 65536 bytes <br> 4. Submit task with image | 
-| **Exceptions** | 3.1 If not possible, then user will be prompt to select a new one| 
+| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
-| **Extends** | Add Task |
+| **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  09.02 (View Task Image)
+### Use Case:  09.02 (Name)
 
 US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
@@ -507,14 +519,32 @@ As a task requester or provider, I want to view any attached photograph for a ta
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | Display image for a task if it has been set |
+| **Goal** | |
 | **Trigger** | |
-| **PreCondition** | Task has a image to display |
+| **PreCondition** | |
 | **PostCondition**| |
-| **Flow** | 1. Task detail screen opens <br> 2. Image is shown after description | 
-| **Exceptions** | | 
+| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
-| **Extends** | View Task Details |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+### Use Case:  09.03 (Name)
+
+US 09.03.01
+As a sys admin, I want each photograph to be under 65536 bytes in size.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** | |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Includes**| |
+| **Extends** | |
 | **Related Artifacts** |  |
 
 # Geolocation and Maps
