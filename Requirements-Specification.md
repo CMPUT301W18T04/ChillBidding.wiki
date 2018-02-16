@@ -435,7 +435,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 
 # Task Done
 
-### Use Case:  07.01 (Name)
+### Use Case:  07.01 (Set Task Done)
 
 US 07.01.01
 As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
@@ -443,28 +443,28 @@ As a task requester, I want to set a task with status: assigned to have status: 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |Task requester|
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Goal** | to set task done |
+| **Trigger** | task provider assigns job status as done|
+| **PreCondition** |task should be assigned|
+| **PostCondition**|Task status completed |
+| **Flow** | | 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  07.02 (Name)
+### Use Case:  07.02 (Set Task Not Done)
 
 US 07.02.01
 As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User requester|
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
+| **Participating Actors** | Task requester|
+| **Goal** | to set task not done|
+| **Trigger** | task provider assigns job status as not done|
+| **PreCondition** |task should be assigned |
+| **PostCondition**| task status not completed|
 | **Flow** | 1. First Step <br> 2. Second Step | 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
