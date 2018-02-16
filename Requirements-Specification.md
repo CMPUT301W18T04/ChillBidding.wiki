@@ -300,7 +300,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 | **PreCondition** |Task requester has bidded on tasks|
 | **PostCondition**|The list of tasks the task provider has bidded on will be shown in the screen|
 | **Flow** || 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -323,7 +323,7 @@ As a task requester, I want to be notified of a bid on my tasks.
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  05.04 (Name)
+### Use Case:  05.04 (View Bidded Tasks)
 
 US 05.04.01
 As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
@@ -359,7 +359,7 @@ As a task requester, I want to view the bids on one of my tasks.
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  05.06 (Name)
+### Use Case:  05.06 (Accept Bid)
 
 US 05.06.01
 As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
@@ -415,7 +415,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  06.02 (Name)
+### Use Case:  06.02 (View Assigned tasks)
 
 US 06.02.01
 As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
@@ -423,12 +423,12 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |Task requester, task provider|
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Goal** |View assigned tasks |
+| **Trigger** |Task requester wants to view the list of assigned tasks|
+| **PreCondition** |Task requester has assigned tasks tasks |
+| **PostCondition**|The list of tasks the task requester has assigned on will be shown in the screen |
+| **Flow** | 1.Task requester opens assigned tasks screen | 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
