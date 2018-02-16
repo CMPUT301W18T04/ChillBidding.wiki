@@ -518,8 +518,8 @@ As a task requester or provider, I want to view any attached photograph for a ta
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
+| **Participating Actors** | Task requester, task provider |
+| **Goal** ||
 | **Trigger** | |
 | **PreCondition** | |
 | **PostCondition**| |
