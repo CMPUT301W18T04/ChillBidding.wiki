@@ -473,22 +473,22 @@ As a task requester, I want to set a task with status: assigned to have status: 
 
 # Offline behavior
 
-### Use Case:  08.01 (Name)
+### Use Case:  08.01 (Offline Task Management)
 
 US 08.01.01
 As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
+| **Participating Actors** | Task Requester |
+| **Goal** | Add and edit task while app is not connected to the server. |
 | **Trigger** | |
-| **PreCondition** | |
+| **PreCondition** | App cannot connect to the server <br> Task requester already have tasks cached on their device |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** | 1. Task requester goes to edit screen of one of their tasks <br> 2. Task requester makes changes and submit <br> 3. Display message showing app is offline and will be syned next time it's connected to the server | 
+| **Exceptions** | 1.1 A message should be displayed to hint no task has been created or cached | 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Edit Task |
 | **Related Artifacts** |  |
 
 # Photographs
