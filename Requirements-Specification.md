@@ -466,7 +466,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **PreCondition** |task should be assigned |
 | **PostCondition**| task status not completed|
 | **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -562,7 +562,7 @@ As a task requester, I want to specify a geo location on a map as further viewab
 | **PreCondition** | Already filled out other task fields |
 | **PostCondition**| |
 | **Flow** | 1. Click on add geo location when adding a task <br> 2. Pick a location from a map <br> 3. Confirm the location and add to task | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | Add Task |
 | **Related Artifacts** |  |
