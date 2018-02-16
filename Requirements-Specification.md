@@ -328,33 +328,33 @@ As a task requester, I want to be notified of a bid on my tasks.
 US 05.04.01
 As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 
-|  Category |Task requester|   
+|  Category |Description|   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
-| **Includes**| |
+| **Participating Actors** |Task requester|
+| **Goal** |Task requester will be able to view a list of their tasks whose status is bidded|
+| **Trigger** |The task requester is interested in viewing the list of their tasks whose status is bidded|
+| **PreCondition** |The task requester must have posted a task|
+| **PostCondition**|The list of tasks with the status bidded will be shown in the screen|
+| **Flow** || 
+| **Exceptions** |1.There aren't any tasks with their status bidded so there won't be any results| 
+| **Includes**||
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  05.05 (Name)
+### Use Case:  05.05 (View the Task Bids)
 
 US 05.05.01
 As a task requester, I want to view the bids on one of my tasks.
 
-|  Category |Task requester|   
+|  Category |Description|   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Participating Actors** |Task requester|
+| **Goal** |Be able to view all the bids for one of the tasks|
+| **Trigger** |The task requester is interested in viewing the bids that were made for one of their tasks|
+| **PreCondition** |The task requester must have a task|
+| **PostCondition**|The list of bids will be shown in the screen|
+| **Flow** || 
+| **Exceptions** |1.There aren't any bids made on the task| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -367,17 +367,17 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |Task requester|
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Goal** |Be able to accept a bid in a task and set the status to assigned|
+| **Trigger** |The task requester is interested in accepting a bid for one of the tasks|
+| **PreCondition** |There must be a bid they want to accept|
+| **PostCondition**|The bid will be accepted and the status of the task will be set to assigned|
+| **Flow** || 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  05.07 (Name)
+### Use Case:  05.07 (Decline a bid)
 
 US 05.07.01
 As a task requester, I want to decline a bid on one of my tasks.
@@ -385,19 +385,19 @@ As a task requester, I want to decline a bid on one of my tasks.
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |Task requester|
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Goal** |Decline a bid|
+| **Trigger** |The task requester wants to decline a bid|
+| **PreCondition** |The task requester must have a task|
+| **PostCondition**|The bid will be declined|
+| **Flow** || 
+| **Exceptions** |1.There are no bids on the task| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
 # Task Assigned
 
-### Use Case:  06.01 (Name)
+### Use Case:  06.01 (Assigned tasks list)
 
 US 06.01.01
 As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
@@ -405,12 +405,12 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |Task provider, task requester|
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Goal** |Task providers will be able to view a list of tasks that they are assigned as well as the task requester's details|
+| **Trigger** ||
+| **PreCondition** |The task provider must have a task they are assigned to|
+| **PostCondition**|The list of tasks will be shown in the screen|
+| **Flow** || 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -491,7 +491,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 | **Extends** | Edit Task |
 | **Related Artifacts** |  |
 
-# Photographs1
+# Photographs
 
 ### Use Case:  09.01 (Name)
 
@@ -519,12 +519,12 @@ As a task requester or provider, I want to view any attached photograph for a ta
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** |View Attached photographs on another users page|
-| **Trigger** | User chooses the photo option in the Task providers page|
-| **PreCondition** |Task provider should have at least on photo uploaded |
-| **PostCondition**|Users views photo |
+| **Goal** | |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
 | **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 No photos on page<br>2.2 System notifies user| 
+| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -537,10 +537,10 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | User  is able to upload photos |
-| **Trigger** | User chooses the photo option  |
+| **Goal** | |
+| **Trigger** | |
 | **PreCondition** | |
-| **PostCondition**| Photo is added to the user's profile |
+| **PostCondition**| |
 | **Flow** | 1. First Step <br> 2. Second Step | 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
