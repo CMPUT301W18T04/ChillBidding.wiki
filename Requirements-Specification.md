@@ -478,25 +478,28 @@ As a task requester, I want to add or edit tasks while off the network, and have
 
 # Photographs
 
-### Use Case:  09.01 (Name)
+### Use Case:  09.01 (Add Task Image)
 
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
+US 09.03.01
+As a sys admin, I want each photograph to be under 65536 bytes in size.
+
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
+| **Participating Actors** | Task Requester / sys admin |
+| **Goal** | Attach image to a task |
+| **Trigger** |  |
+| **PreCondition** | Requester already has a photo they want to be uploaded |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** | 1. Click on add image <br> 2. Select a image from Gallery <br> 3. Image resizes to fit 65536 bytes <br> 4. Submit task with image | 
+| **Exceptions** | 3.1 If not possible, then user will be prompt to select a new one| 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Add Task |
 | **Related Artifacts** |  |
 
-### Use Case:  09.02 (Name)
+### Use Case:  09.02 (View Task Image)
 
 US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
@@ -504,32 +507,14 @@ As a task requester or provider, I want to view any attached photograph for a ta
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
+| **Goal** | Display image for a task if it has been set |
 | **Trigger** | |
-| **PreCondition** | |
+| **PreCondition** | Task has a image to display |
 | **PostCondition**| |
 | **Flow** | 1. First Step <br> 2. Second Step | 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-
-### Use Case:  09.03 (Name)
-
-US 09.03.01
-As a sys admin, I want each photograph to be under 65536 bytes in size.
-
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
-| **Includes**| |
-| **Extends** | |
+| **Extends** | View Task |
 | **Related Artifacts** |  |
 
 # Geolocation and Maps
