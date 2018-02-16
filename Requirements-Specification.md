@@ -55,7 +55,7 @@ A user is able to accept or delete any bid on their bidded task.
 
 # Task Basics
 
-### Use Case:  01.01 (Name)
+### Use Case:  01.01 (Add task)
 
 US 01.01.01
 As a task requester, I want to add a task to my list of tasks, each denoted with a title, brief description, and initial status: requested.
@@ -68,31 +68,31 @@ As a task requester, I want the maximum length of the task description to be at 
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** | Task requester |
 | **Goal** | Add a task |
-| **Trigger** | User has a task they want to add to the list |
-| **PreCondition** | User knows title, description and status |
+| **Trigger** | Task requester has a task they want to add to the list |
+| **PreCondition** | Task requester knows title, description and status |
 | **PostCondition**| Tasks is added to the list of tasks|
-| **Flow** | 1. User indicates that they would like to add a task<br>2.System asks for title, description, and status<br>3.User will enter the details and the system will add a new task | 
-| **Exceptions** |1. User does not fill out the mandatory fields<br>2. The length of the title is above 30 characters<br>3.The length of the task description is more than 300 characters<br>4.Task is not added to the list of tasks| 
+| **Flow** | 1. Task requester indicates that they would like to add a task<br>2.System asks for title, description, and status<br>3.Task requester will enter the details and the system will add a new task | 
+| **Exceptions** |1. Task requester does not fill out the mandatory fields<br>2. The length of the title is above 30 characters<br>3.The length of the task description is more than 300 characters<br>4.Task is not added to the list of tasks| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  01.02 (Name)
+### Use Case:  01.02 (View List of Tasks)
 
 US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Participating Actors** | Task Requester|
+| **Goal** |View a list of tasks|
+| **Trigger** |Task requester wants to view a list of the tasks|
+| **PreCondition** |Task requester knows his username and password|
+| **PostCondition**|The list will be shown|
+| **Flow** |1. Task requester enters his username and password<br>2.Task requester clicks on the Submit button| 
+| **Exceptions** |1.The information is not correct<br>2.The fields are left blank| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -104,14 +104,14 @@ As a task requester, I want to edit the details for any one of my tasks.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
-| **Includes**| |
+| **Participating Actors** | Task requester |
+| **Goal** |Edit one of the tasks|
+| **Trigger** |Task requester has a task they need to edit|
+| **PreCondition** ||
+| **PostCondition**|The task will be edited|
+| **Flow** |1.Task requester clicks on the task they want to edit<br>2.They click on the Edit Task button<br>3.They can edit the details | 
+| **Exceptions** |1.User deletes the information from a mandatory field<br>2.The length of the new title is more than 30 characters<br>3.The length of the description is more than 300 characters| 
+| **Includes**|View List of Tasks|
 | **Extends** | |
 | **Related Artifacts** |  |
 
