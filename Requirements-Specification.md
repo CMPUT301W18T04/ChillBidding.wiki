@@ -500,13 +500,13 @@ As a task requester, I want to optionally attach one or more photographs as furt
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** |Users adds photos to his task|
-| **Trigger** |User chooses to add photos |
+| **Participating Actors** | task requester |
+| **Goal** |task requester adds photos to his task|
+| **Trigger** |task requester chooses to add photos |
 | **PreCondition** | |
 | **PostCondition**|System adds photos|
-| **Flow** | 1. User chooses to add photos  <br> 2. System prompts user to select photos <br> 3. User selects photos <br> 4. System updates photos to the user's page | 
-| **Exceptions** | 2.1 User selects no photos to upload<br>2.2 System displayes error message| 
+| **Flow** | 1. task requester chooses to add photos  <br> 2. System prompts task requester to select photos <br> 3. task requester selects photos <br> 4. System updates photos to the task requester's page | 
+| **Exceptions** | 2.1 User selects no photos to upload<br>2.2 System displays error message| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -520,7 +520,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 |---|---|  
 | **Participating Actors** | Task requester, task provider |
 | **Goal** | View the photos Attached for the task |
-| **Trigger** | Task requester, task provider chooses to view the photos |
+| **Trigger** | Task requester or task provider chooses to view the photos |
 | **PreCondition** | Photos should exist on the page |
 | **PostCondition**| Views photos |
 | **Flow** | 1. Task requester or task provider chooses to view photos<br> 2. System displays photos| 
@@ -536,7 +536,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
+| **Participating Actors** | sys admin,task requester |
 | **Goal** |Users adds photo to his profile |
 | **Trigger** |User chooses to add photo |
 | **PreCondition** | Either the user has a few photos or none on his task page|
