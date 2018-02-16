@@ -549,25 +549,25 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 # Geolocation and Maps
 
-### Use Case:  10.01 (Name)
+### Use Case:  10.01 (Set Geo Location For Task)
 
 US 10.01.01
 As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
+| **Participating Actors** | Task Requester |
+| **Goal** | Specify a geo location for a task |
+| **Trigger** | Task Requester wants to add a geo location for task |
+| **PreCondition** | Already filled out other task fields |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Flow** | 1. Click on add geo location when adding a task <br> 2. Pick a location from a map <br> 3. Confirm the location and add to task | 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
-| **Extends** | |
+| **Extends** | Add Task |
 | **Related Artifacts** |  |
 
-### Use Case:  10.02 (Name)
+### Use Case:  10.02 (View Task Location)
 
 US 10.02.01
 As a task requester or provider, I want to view any geo location for a task, on a map.
@@ -575,30 +575,30 @@ As a task requester or provider, I want to view any geo location for a task, on 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
+| **Goal** | Display geo location for a task |
+| **Trigger** | User views a task detail |
 | **PreCondition** | |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** | 1. User goes into a task detail screen <br> 2. Display the task with a map | 
+| **Exceptions** | 2.1 If task does not have a geo location then no map is displayed | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  10.03 (Name)
+### Use Case:  10.03 (Nearby Tasks)
 
 US 10.03.01
 As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
+| **Participating Actors** | Task Provider |
+| **Goal** | Display nearby tasks on a map |
+| **Trigger** | Task provider wants to view tasks nearby them |
 | **PreCondition** | |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** | 1. Task provider goes to nearby screen <br> 2. Request current location <br> 3. Display nearby tasks on a map | 
+| **Exceptions** | 2.1 Show message linked to settings if task provider does not have gps enabled <br> 2.2 Show rational for location permission if user denied location request | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
