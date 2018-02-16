@@ -168,7 +168,7 @@ Bidded means at least one provider bidded on the task.
 | **PreCondition** |Know the previous status of the task|
 | **PostCondition**|The task status is updated|
 | **Flow** || 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Exceptions** | 2.1 Task is already done<br>2.2 System prompts message that task is already done| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
