@@ -447,7 +447,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Trigger** | task provider assigns job status as done|
 | **PreCondition** |task should be assigned|
 | **PostCondition**|Task status completed |
-| **Flow** | | 
+| **Flow** |1.User selects view assigned tasks<br>2. Sets task to done | 
 | **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
@@ -465,7 +465,7 @@ As a task requester, I want to set a task with status: assigned to have status: 
 | **Trigger** | task provider assigns job status as not done|
 | **PreCondition** |task should be assigned |
 | **PostCondition**| task status not completed|
-| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Flow** | 1.User selects view assigned tasks<br>2. Sets task to not done | 
 | **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
