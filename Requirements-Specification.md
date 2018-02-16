@@ -221,7 +221,7 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 | **Participating Actors** | User |
 | **Goal** |Obtain other users' contact information|
 | **Trigger** |User wants to be informed about other users' details|
-| **PreCondition** ||
+| **PreCondition** |Username should exist|
 | **PostCondition**|The information is shown in the screen|
 | **Flow** |1. While in the Task Detail activity user clicks on the username.<br>2.The contact information of the username will be shown in the screen| 
 | **Exceptions** || 
