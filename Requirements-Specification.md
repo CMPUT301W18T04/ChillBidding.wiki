@@ -537,12 +537,12 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
+| **Goal** |Users adds photo to his profile |
+| **Trigger** |User chooses to add photos |
 | **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **PostCondition**|System updates photos to user's page|
+| **Flow** | 1. User chooses to add photos  <br> 2. System prompts user to select photos <br> 3. User selects photos <br> 4. System updates photos to the user's page | 
+| **Exceptions** | 2.1 Photo size is greater than 65536 bytes 2<br>2.2 | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
