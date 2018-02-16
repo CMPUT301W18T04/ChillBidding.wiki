@@ -524,7 +524,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 | **PreCondition** | Photos should exist on the page |
 | **PostCondition**| Views photos |
 | **Flow** | 1. Task requester or task provider chooses to view photos<br> 2. System displays photos| 
-| **Exceptions** | 2.1 Photos do not exist 2<br>2.2 System displays an error| 
+| **Exceptions** | 2.1 Photos do not exist <br>2.2 System displays an error| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -542,7 +542,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 | **PreCondition** | Either the user has a few photos or none on his task page|
 | **PostCondition**|System updates photo to user's page|
 | **Flow** | 1. User chooses to add photo  <br> 2. System prompts user to select photo <br> 3. User selects photo <br> 4. System updates photo to the user's page | 
-| **Exceptions** | 2.1 Photo size is greater than 65536 bytes 2<br>2.2 System displays error message | 
+| **Exceptions** | 2.1 Photo size is greater than 65536 bytes <br>2.2 System displays error message | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
