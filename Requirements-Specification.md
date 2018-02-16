@@ -498,6 +498,9 @@ As a task requester, I want to add or edit tasks while off the network, and have
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
+US 09.03.01
+As a sys admin, I want each photograph to be under 65536 bytes in size.
+
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | task requester |
@@ -505,8 +508,8 @@ As a task requester, I want to optionally attach one or more photographs as furt
 | **Trigger** |task requester chooses to add photos |
 | **PreCondition** | |
 | **PostCondition**|System adds photos|
-| **Flow** | 1. task requester chooses to add photos  <br> 2. System prompts task requester to select photos <br> 3. task requester selects photos <br> 4. System updates photos to the task requester's page | 
-| **Exceptions** | 2.1 User selects no photos to upload<br>2.2 System displays error message| 
+| **Flow** | 1. Task requester clicks on add image in Add Task Activity  <br> 2. Opens Gallery and select a image. <br> 3. task requester selects photos <br> 4. App resizes images to fit 65536 bytes. <br> 5. Submit task and upload image | 
+| **Exceptions** | 4.1 If the image cannot be resized to fit 65536 bytes then user will be asked to select a new image.| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -531,8 +534,6 @@ As a task requester or provider, I want to view any attached photograph for a ta
 
 ### Use Case:  09.03 (Image Size Restriction)
 
-US 09.03.01
-As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 |  Category | Description |   
 |---|---|  
