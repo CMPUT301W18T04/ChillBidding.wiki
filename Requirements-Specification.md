@@ -61,7 +61,7 @@ US 01.01.01
 As a task requester, I want to add a task to my list of tasks, each denoted with a title, brief description, and initial status: requested.
 
 US 01.01.02 (added 2018-02-14)
-As a task requester, I want the maximum length of the task title to be at least 30 characters.
+As a task requester, I want the maximum length of the task title to be 30 characters.
 
 US 01.01.03 (added 2018-02-14)
 As a task requester, I want the maximum length of the task description to be at least 300 characters.
@@ -74,7 +74,7 @@ As a task requester, I want the maximum length of the task description to be at 
 | **PreCondition** | User knows title, description and status |
 | **PostCondition**| Tasks is added to the list of tasks|
 | **Flow** | 1. User indicates that they would like to add a task<br>2.System asks for title, description, and status<br>3.User will enter the details and the system will add a new task | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Exceptions** |1. User does not fill out the mandatory fields<br>2. The length of the title is above 30 characters<br>3.The length of the task description is more than 300 characters<br>4.Task is not added to the list of tasks| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
