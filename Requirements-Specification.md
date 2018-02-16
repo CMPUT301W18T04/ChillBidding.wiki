@@ -115,7 +115,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  01.04 (Name)
+### Use Case:  01.04 (Delete task)
 
 US 01.04.01
 As a task requester, I want to delete a task of mine.
@@ -125,7 +125,7 @@ As a task requester, I want to delete a task of mine.
 | **Participating Actors** |Task requester|
 | **Goal** |Delete one of the tasks|
 | **Trigger** |1.Task requester wants to delete one of their tasks<br>2.The task is done|
-| **PreCondition** |The task requester is signed into their account|
+| **PreCondition** |The task requester is signed into their account<br>The task requester has at least one task.|
 | **PostCondition**|The task is deleted|
 | **Flow** |1. The task requester clicks on the Edit task button<br>2.Task requester goes into an Edit Task activity<br>3.Task requester clicks on the Delete Task button<br>3.The task is deleted| 
 | **Exceptions** |1. System is unable to delete the task<br>1.1 Task not deleted, and presents error to task requester| 
@@ -145,9 +145,9 @@ As a task requester or provider, I want to view all the details for a given task
 | **Participating Actors** | Task requester or provider |
 | **Goal** |View the full task details|
 | **Trigger** |User wants to view the task details|
-| **PreCondition** ||
+| **PreCondition** |There must be a task for the user to view|
 | **PostCondition**|A list of the full details for the task is shown in the screen|
-| **Flow** |1. User goes into the History Fragment activity<br>2. User clicks on the task they want to view the details of<br>3.User goes to Edit Task activity where they can see the task details| 
+| **Flow** |1. User goes into the History Fragment activity<br>2. User clicks on the task they want to view the details of<br>3.User goes to Task Detail activity where they can see the task details| 
 | **Exceptions** || 
 | **Includes**|View List of Tasks|
 | **Extends** | |
@@ -205,13 +205,13 @@ As a user, I want to edit the contact information in my profile.
 | **Trigger** |User wants to change the profile details|
 | **PreCondition** |User is already signed in|
 | **PostCondition**|The profile information will be updated|
-| **Flow** || 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** |1. The user touches the app icon or swipes left<br> 2.The navigation drawer is shown<br>3.User clicks on Settings<br>4.Settings activity is opened<br>5.User can edit old information and/or add new one| 
+| **Exceptions** |1. The new information is invalid<br>1.1 System throws error<br>1.2 System shows message requesting the user to provide valid information| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  03.03 (Name)
+### Use Case:  03.03 (Retrieve users' information)
 
 US 03.03.01
 As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
@@ -219,32 +219,32 @@ As a user, I want to, whenever a username is shown, be able to retrieve and see 
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
-| **Includes**| |
+| **Goal** |Obtain other users' contact information|
+| **Trigger** |User wants to be informed about other users' details|
+| **PreCondition** ||
+| **PostCondition**|The information is shown in the screen|
+| **Flow** |1. While in the Task Detail activity user clicks on the username.<br>2.The contact information of the username will be shown in the screen| 
+| **Exceptions** || 
+| **Includes**|View Task Details|
 | **Extends** | |
 | **Related Artifacts** |  |
 
 # Searching
 
-### Use Case:  04.01 (Name)
+### Use Case:  04.01 (Search keyword)
 
 US 04.01.01
 As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Participating Actors** |Task provider|
+| **Goal** |Search for all tasks that contain a set of keywords and whose status is requested or bidded|
+| **Trigger** |The task provider wants to find all the requested or bidded tasks that contain a word|
+| **PreCondition** |Task provider knows what category to search for|
+| **PostCondition**|The tasks will be displayed in the screen|
+| **Flow** |1. The user touches the app icon or swipes left<br> 2.The navigation drawer is shown<br>3.User clicks on Search<br>4.Search Fragment is opened<br>5.User types the keyword in the search bar| 
+| **Exceptions** |1.There are no results<br>1.1 System displays message indicating that no results were found| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
