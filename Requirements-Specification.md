@@ -493,7 +493,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 
 # Photographs
 
-### Use Case:  09.01 (Name)
+### Use Case:  09.01 (Attach Task Image)
 
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
@@ -511,7 +511,7 @@ As a task requester, I want to optionally attach one or more photographs as furt
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  09.02 (Name)
+### Use Case:  09.02 (View Attached Task Image)
 
 US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
@@ -529,7 +529,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  09.03 (Name)
+### Use Case:  09.03 (Image Size Restriction)
 
 US 09.03.01
 As a sys admin, I want each photograph to be under 65536 bytes in size.
