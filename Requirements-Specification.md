@@ -491,7 +491,7 @@ As a task requester, I want to add or edit tasks while off the network, and have
 | **Extends** | Edit Task |
 | **Related Artifacts** |  |
 
-# Photographs
+# Photographs1
 
 ### Use Case:  09.01 (Name)
 
@@ -519,12 +519,12 @@ As a task requester or provider, I want to view any attached photograph for a ta
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
+| **Goal** |View Attached photographs on another users page|
+| **Trigger** | User chooses the photo option in the Task providers page|
+| **PreCondition** |Task provider should have at least on photo uploaded |
+| **PostCondition**|Users views photo |
 | **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Exceptions** | 2.1 No photos on page<br>2.2 System notifies user| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -537,10 +537,10 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
+| **Goal** | User  is able to upload photos |
+| **Trigger** | User chooses the photo option  |
 | **PreCondition** | |
-| **PostCondition**| |
+| **PostCondition**| Photo is added to the user's profile |
 | **Flow** | 1. First Step <br> 2. Second Step | 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
