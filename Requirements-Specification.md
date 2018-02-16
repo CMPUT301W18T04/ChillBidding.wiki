@@ -511,8 +511,8 @@ As a task requester or provider, I want to view any attached photograph for a ta
 | **Trigger** | |
 | **PreCondition** | Task has a image to display |
 | **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Flow** | 1. Task detail screen opens <br> 2. Image is shown after description | 
+| **Exceptions** | | 
 | **Includes**| |
 | **Extends** | View Task |
 | **Related Artifacts** |  |
