@@ -501,12 +501,12 @@ As a task requester, I want to optionally attach one or more photographs as furt
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
+| **Goal** |Users adds photos to his task|
+| **Trigger** |User chooses to add photos |
 | **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **PostCondition**|System adds photos|
+| **Flow** | 1. User chooses to add photos  <br> 2. System prompts user to select photos <br> 3. User selects photos <br> 4. System updates photos to the user's page | 
+| **Exceptions** | 2.1 User selects no photos to upload<br>2.2 System displayes error message| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -524,7 +524,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 | **PreCondition** | Photos should exist on the page |
 | **PostCondition**| Views photos |
 | **Flow** | 1. Task requester or task provider chooses to view photos<br> 2. System displays photos| 
-| **Exceptions** | 2.1 Photos do not exist 2<br>2.2 System prompts an error| 
+| **Exceptions** | 2.1 Photos do not exist 2<br>2.2 System displays an error| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -538,11 +538,11 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 |---|---|  
 | **Participating Actors** | User |
 | **Goal** |Users adds photo to his profile |
-| **Trigger** |User chooses to add photos |
-| **PreCondition** | |
-| **PostCondition**|System updates photos to user's page|
-| **Flow** | 1. User chooses to add photos  <br> 2. System prompts user to select photos <br> 3. User selects photos <br> 4. System updates photos to the user's page | 
-| **Exceptions** | 2.1 Photo size is greater than 65536 bytes 2<br>2.2 | 
+| **Trigger** |User chooses to add photo |
+| **PreCondition** | Either the user has a few photos or none on his task page|
+| **PostCondition**|System updates photo to user's page|
+| **Flow** | 1. User chooses to add photo  <br> 2. System prompts user to select photo <br> 3. User selects photo <br> 4. System updates photo to the user's page | 
+| **Exceptions** | 2.1 Photo size is greater than 65536 bytes 2<br>2.2 System displays error message | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
