@@ -519,12 +519,12 @@ As a task requester or provider, I want to view any attached photograph for a ta
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Task requester, task provider |
-| **Goal** ||
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Goal** | View the photos Attached for the task |
+| **Trigger** | Task requester, task provider chooses to view the photos |
+| **PreCondition** | Photos should exist on the page |
+| **PostCondition**| Views photos |
+| **Flow** | 1. Task requester or task provider chooses to view photos<br> 2. System displays photos| 
+| **Exceptions** | 2.1 Photos do not exist 2<br>2.2 System prompts an error| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
