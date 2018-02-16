@@ -514,7 +514,7 @@ As a task requester or provider, I want to view any attached photograph for a ta
 | **Flow** | 1. Task detail screen opens <br> 2. Image is shown after description | 
 | **Exceptions** | | 
 | **Includes**| |
-| **Extends** | View Task |
+| **Extends** | View Task Details |
 | **Related Artifacts** |  |
 
 # Geolocation and Maps
