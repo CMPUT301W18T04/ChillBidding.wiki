@@ -73,7 +73,7 @@ As a task requester, I want the maximum length of the task description to be at 
 | **Trigger** | User has a task they want to add to the list |
 | **PreCondition** | User knows title, description and status |
 | **PostCondition**| Tasks is added to the list of tasks|
-| **Flow** | 1. User indicates that they would like to add a task  | 
+| **Flow** | 1. User indicates that they would like to add a task<br>2.System asks for title, description, and status<br>3.User will enter the details and the system will add a new task | 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
 | **Extends** | |
