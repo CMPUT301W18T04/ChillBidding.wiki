@@ -74,7 +74,7 @@ As a task requester, I want the maximum length of the task description to be at 
 | **PreCondition** | Task requester knows title, description and status |
 | **PostCondition**| Tasks is added to the list of tasks|
 | **Flow** | 1. Task requester indicates that they would like to add a task<br>2.System asks for title, description, and status<br>3.Task requester will enter the details and the system will add a new task | 
-| **Exceptions** |1. Task requester does not fill out the mandatory fields<br>2. The length of the title is above 30 characters<br>3.The length of the task description is more than 300 characters<br>4.Task is not added to the list of tasks| 
+| **Exceptions** |1. Task requester does not fill out the mandatory fields<br>1.1 System prompts again for the details<br>1.3 Task requester enters the details and the system saves it<br>2. The length of the title is above 30 characters<br>2.1 Show message requesting the task requester to change the title<br> 3.The length of the task description is more than 300 characters<br>3.1 Show message reminding the maximum characters possible| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -92,12 +92,12 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 | **PreCondition** |Task requester knows his username and password|
 | **PostCondition**|The list will be shown|
 | **Flow** |1. Task requester enters his username and password<br>2.Task requester clicks on the Submit button| 
-| **Exceptions** |1.The information is not correct<br>2.The fields are left blank| 
+| **Exceptions** |1.The information is not correct<br>1.1 Show message that the information is not correct<br>1.2 Go back to initial screen<br> 2.The fields are left blank<br>2.1 Ask the task requester to enter information| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  01.03 (Name)
+### Use Case:  01.03 (Edit Task)
 
 US 01.03.01
 As a task requester, I want to edit the details for any one of my tasks.
@@ -107,10 +107,10 @@ As a task requester, I want to edit the details for any one of my tasks.
 | **Participating Actors** | Task requester |
 | **Goal** |Edit one of the tasks|
 | **Trigger** |Task requester has a task they need to edit|
-| **PreCondition** ||
+| **PreCondition** |The task provider is logged into their account|
 | **PostCondition**|The task will be edited|
-| **Flow** |1.Task requester clicks on the task they want to edit<br>2.They click on the Edit Task button<br>3.They can edit the details | 
-| **Exceptions** |1.User deletes the information from a mandatory field<br>2.The length of the new title is more than 30 characters<br>3.The length of the description is more than 300 characters| 
+| **Flow** |1.Task requester clicks on the task they want to edit<br>2.They click on the Edit Task button<br>3.Task requester goes into the Edit Task activity<br>4.Task requester can edit the details | 
+| **Exceptions** |1.User deletes the information from a mandatory field<br>1.1 System prompts for details<br> 2.The length of the new title is more than 30 characters<br>2.1 Show message that asks for valid information<br> 3.The length of the description is more than 300 characters<br>3.1 Show message indicating that the description should be less than 300 characters| 
 | **Includes**|View List of Tasks|
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -120,40 +120,40 @@ As a task requester, I want to edit the details for any one of my tasks.
 US 01.04.01
 As a task requester, I want to delete a task of mine.
 
-|  Category | Description |   
+|  Category |Delete task|   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
-| **Includes**| |
+| **Participating Actors** |Task requester|
+| **Goal** |Delete one of the tasks|
+| **Trigger** |1.Task requester wants to delete one of their tasks<br>2.The task is done|
+| **PreCondition** |The task requester is signed into their account|
+| **PostCondition**|The task is deleted|
+| **Flow** |1. The task requester clicks on the Edit task button<br>2.Task requester goes into an Edit Task activity<br>3.Task requester clicks on the Delete Task button<br>3.The task is deleted| 
+| **Exceptions** |1. System is unable to delete the task<br>1.1 Task not deleted, and presents error to task requester| 
+| **Includes**|Edit Task|
 | **Extends** | |
 | **Related Artifacts** |  |
 
 # Task Details
 
-### Use Case:  02.01 (Name)
+### Use Case:  02.01 (View Task Details)
 
 US 02.01.01
 As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
-| **Includes**| |
+| **Participating Actors** | Task requester or provider |
+| **Goal** |View the full task details|
+| **Trigger** |User wants to view the task details|
+| **PreCondition** ||
+| **PostCondition**|A list of the full details for the task is shown in the screen|
+| **Flow** |1. User goes into the History Fragment activity<br>2. User clicks on the task they want to view the details of<br>3.User goes to Edit Task activity where they can see the task details| 
+| **Exceptions** || 
+| **Includes**|View List of Tasks|
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  02.02 (Name)
+### Use Case:  02.02 (Set Task Status)
 
 US 02.02.01
 As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
@@ -162,12 +162,12 @@ Bidded means at least one provider bidded on the task.
 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Participating Actors** |Task requester or provider|
+| **Goal** |Change the status of the task|
+| **Trigger** |1. Work on a task<br> 2.Update the task status|
+| **PreCondition** |Know the previous status of the task|
+| **PostCondition**|The task status is updated|
+| **Flow** || 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
 | **Extends** | |
@@ -175,7 +175,7 @@ Bidded means at least one provider bidded on the task.
 
 # User Profile
 
-### Use Case:  03.01 (Name)
+### Use Case:  03.01 (Create profile)
 
 US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
@@ -183,17 +183,17 @@ As a user, I want a profile with a unique username and my contact information.
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
-| **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
+| **Goal** |Create a profile containing the user's contact information|
+| **Trigger** |A user wants to create a unique profile|
+| **PreCondition** |User knows the username and contact information they want to set|
+| **PostCondition**|The unique profile is created|
+| **Flow** |1.User opens the app which goes straight to Login activity<br>2.User clicks on Create account button<br>3.User goes to sign up activity<br>4.User provides a logo, their email, username and password<br>5.User clicks the submit button| 
+| **Exceptions** |1.The username or email is already taken<br>1.1 System presents error to user<br>1.2 System prompts user to write another username and/or email<br>2.One of the mandatory fields are empty<br>2.1 Show message to remind user to fill the mandatory fields| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  03.02 (Name)
+### Use Case:  03.02 (Edit Profile)
 
 US 03.02.01
 As a user, I want to edit the contact information in my profile.
@@ -201,11 +201,11 @@ As a user, I want to edit the contact information in my profile.
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** | 1. First Step <br> 2. Second Step | 
+| **Goal** |Edit the profile information|
+| **Trigger** |User wants to change the profile details|
+| **PreCondition** |User is already signed in|
+| **PostCondition**|The profile information will be updated|
+| **Flow** || 
 | **Exceptions** | 2.1 Error 1 in step 2<br>2.2 Error 2 in step 2| 
 | **Includes**| |
 | **Extends** | |
