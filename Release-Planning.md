@@ -1,3 +1,11 @@
+# Part 3
+| Planned Date | Task | Completed Date |
+|---|---|---|
+| 2018-02-20 | Address Feedback |  |
+| 2018-02-20 | UML |  |
+| 2018-02-20 | Model Classes |  |
+| 2018-02-22 | Unit Tests |  |
+
 # Part 4
 | Planned Date | Task | Completed Date |
 |---|---|---|
