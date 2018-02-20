@@ -48,8 +48,8 @@ As a task requester, I want to view a list of my tasks, with their titles and st
 | **Trigger** |Task requester wants to view a list of the tasks|
 | **PreCondition** |Task requester knows his username and password|
 | **PostCondition**|The list will be shown|
-| **Flow** |1. Task requester enters his username and password<br>2.Task requester clicks on the Submit button| 
-| **Exceptions** |1.The information is not correct<br>1.1 Show message that the information is not correct<br>1.2 Go back to initial screen<br> 2.The fields are left blank<br>2.1 Ask the task requester to enter information| 
+| **Flow** |1. User opens side menu and selects History<br>2. User goes to History Fragment activity<br>3.User tasks are displayed| 
+| **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -144,15 +144,33 @@ As a user, I want a profile with a unique username and my contact information.
 | **Trigger** |A user wants to create a unique profile|
 | **PreCondition** |User knows the username and contact information they want to set|
 | **PostCondition**|The unique profile is created|
-| **Flow** |1.User opens the app which goes straight to Login activity<br>2.User clicks on Create account button<br>3.User goes to sign up activity<br>4.User provides a logo, their email, username and password<br>5.User clicks the submit button| 
+| **Flow** |1.User opens the app which goes straight to Login activity<br>2.User clicks on Create account button<br>3.User goes to sign up activity<br>4.User provides their email, username and password<br>5.User clicks the submit button| 
 | **Exceptions** |1.The username or email is already taken<br>1.1 System presents error to user<br>1.2 System prompts user to write another username and/or email<br>2.One of the mandatory fields are empty<br>2.1 Show message to remind user to fill the mandatory fields| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  03.02 (Edit Profile)
+### Use Case:  03.02 (Create profile)
 
-US 03.02.01
+US 03.01.01
+As a user, I want to be able to login with my username and password.
+
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** |Login with username and navigate to user homepage|
+| **Trigger** |A user wants to login the app|
+| **PreCondition** |User knows their username and password|
+| **PostCondition**|The user logs in and automatically goes to user homepage|
+| **Flow** |1.User opens the app which goes straight to Login activity<br>2.User enters in username and password<br>3.User clicks on Login button<br>4.User homepage is displayed| 
+| **Exceptions** |1.The username doesn't exist<br>1.1 System presents error to user<br>1.2 System prompts user to re-enter username and password<br>2.One of the fields is left empty<br>2.1 Show message to remind user to fill the mandatory field<br>3.The password is incorrect<br>3.1 System presents error to user<br>3.2 System prompts user to re-enter password| 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+### Use Case:  03.03 (Edit Profile)
+
+US 03.03.01
 As a user, I want to edit the contact information in my profile.
 
 |  Category | Description |   
@@ -168,9 +186,9 @@ As a user, I want to edit the contact information in my profile.
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  03.03 (Retrieve users' information)
+### Use Case:  03.04 (Retrieve users' information)
 
-US 03.03.01
+US 03.04.01
 As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
 |  Category | Description |   
