@@ -238,7 +238,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 | **Trigger** |The tasks provider wants to make a bid, using  a monetary amount|
 | **PreCondition** |1.The task provider should know beforehand which task they want to bid on|
 | **PostCondition**|The task provider will make a bid|
-| **Flow** || 
+| **Flow** |1.User clicks on the task they want to bid on<br>2.User goes to Place Bid activity.<br>3.User enters a monetary amount and clicks on Place Bid.| 
 | **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
@@ -256,7 +256,7 @@ As a task provider, I want to view a list of tasks that I have bidded on, each w
 | **Trigger** |Task requester wants to view the list of tasks they have bidded on|
 | **PreCondition** |Task requester has bidded on tasks|
 | **PostCondition**|The list of tasks the task provider has bidded on will be shown in the screen|
-| **Flow** || 
+| **Flow** |1.User goes to History Fragment activity<br>2.User clicks on Tasks Provided<br>3. A list view of all tasks that the user provided is displayed.| 
 | **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
