@@ -4,7 +4,7 @@ A person who uses the app.
 ## Task
 A piece of work that needs to be done.
 ## System
-A system is a regularly interacting or interdependent group of items forming a unified whole.
+A regularly interacting or interdependent group of items forming a unified whole.
 ## Bid
 A monetary offer made by a task requester to work on a task.
 ## Task Requester
