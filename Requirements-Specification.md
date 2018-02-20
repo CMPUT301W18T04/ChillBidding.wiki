@@ -124,7 +124,7 @@ Bidded means at least one provider bidded on the task.
 | **Trigger** |1. Work on a task<br> 2.Update the task status|
 | **PreCondition** |Know the previous status of the task|
 | **PostCondition**|The task status is updated|
-| **Flow** || 
+| **Flow** |(Status of tasks are automatically set)| 
 | **Exceptions** | 2.1 Task is already done<br>2.2 System prompts message that task is already done| 
 | **Includes**| |
 | **Extends** | |
@@ -366,7 +366,7 @@ As a task provider, I want to view a list of tasks I am assigned, each task with
 | **Trigger** ||
 | **PreCondition** |The task provider must have a task they are assigned to|
 | **PostCondition**|The list of tasks will be shown in the screen|
-| **Flow** || 
+| **Flow** |1.User goes to History Fragment activity<br>2.User clicks on Tasks Provided<br>3.User clicks on drop-down menu and selects assigned<br>4.A list view of all provided tasks with status assigned is displayed.| 
 | **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
@@ -384,7 +384,7 @@ As a task requester, I want to view a list of my tasks with status: assigned, ea
 | **Trigger** |Task requester wants to view the list of assigned tasks|
 | **PreCondition** |Task requester has assigned tasks tasks |
 | **PostCondition**|The list of tasks the task requester has assigned on will be shown in the screen |
-| **Flow** | 1.Task requester opens assigned tasks screen | 
+| **Flow** | 1.User goes to History Fragment activity<br>2.User clicks on Tasks Posted<br>3.User clicks on drop-down menu and selects assigned<br>4.A list view of all posted tasks with status assigned is displayed.| 
 | **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
