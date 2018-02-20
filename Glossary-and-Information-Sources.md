@@ -1,6 +1,8 @@
 # Definition
 ## User
 A person who uses the app.
+## Task
+A piece of work that needs to be done.
 ## Task Requester
 An user who requests a service/task to be completed by other users.
 ## Task Provider
