@@ -162,7 +162,7 @@ As a user, I want to be able to login with my username and password.
 | **Trigger** |A user wants to login the app|
 | **PreCondition** |User knows their username and password|
 | **PostCondition**|The user logs in and automatically goes to user homepage|
-| **Flow** |1.User opens the app which goes straight to Login activity<br>2.User enters in username and password<br>3.User clicks on Login button<br>4.User homepage is displayed| 
+| **Flow** |1.User opens the app which goes straight to Login activity<br>2.User enters in username and password<br>3.User clicks on Login button<br>4.User homepage is displayed (History Fragment activity)| 
 | **Exceptions** |1.The username doesn't exist<br>1.1 System presents error to user<br>1.2 System prompts user to re-enter username and password<br>2.One of the fields is left empty<br>2.1 Show message to remind user to fill the mandatory field<br>3.The password is incorrect<br>3.1 System presents error to user<br>3.2 System prompts user to re-enter password| 
 | **Includes**| |
 | **Extends** | |
