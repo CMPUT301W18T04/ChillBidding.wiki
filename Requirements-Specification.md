@@ -274,7 +274,7 @@ As a task requester, I want to be notified of a bid on my tasks.
 | **Trigger** |Task requester wants to know if someone made a bid on their tasks|
 | **PreCondition** |The task requester must have posted a task|
 | **PostCondition**|The system will send a notification message to the task requester when a new bid is made|
-| **Flow** || 
+| **Flow** |1.Another user places a bid on the task<br>2.The requester of that task receives a notification| 
 | **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
@@ -292,7 +292,7 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 | **Trigger** |The task requester is interested in viewing the list of their tasks whose status is bidded|
 | **PreCondition** |The task requester must have posted a task|
 | **PostCondition**|The list of tasks with the status bidded will be shown in the screen|
-| **Flow** || 
+| **Flow** |1.User goes to History Fragment activity<br>2.User clicks on Tasks Posted<br>3.User clicks on drop-down menu and selects Bidded<br>4.A list view of all posted tasks with status bidded is displayed.| 
 | **Exceptions** |1.There aren't any tasks with their status bidded so there won't be any results| 
 | **Includes**||
 | **Extends** | |
@@ -310,7 +310,7 @@ As a task requester, I want to view the bids on one of my tasks.
 | **Trigger** |The task requester is interested in viewing the bids that were made for one of their tasks|
 | **PreCondition** |The task requester must have a task|
 | **PostCondition**|The list of bids will be shown in the screen|
-| **Flow** || 
+| **Flow** |1.User clicks on a task with the status bidded<br>2.Task details and bid list is displayed| 
 | **Exceptions** |1.There aren't any bids made on the task| 
 | **Includes**| |
 | **Extends** | |
@@ -328,7 +328,7 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 | **Trigger** |The task requester is interested in accepting a bid for one of the tasks|
 | **PreCondition** |There must be a bid they want to accept|
 | **PostCondition**|The bid will be accepted and the status of the task will be set to assigned|
-| **Flow** || 
+| **Flow** |1.User selects a task with the status bidded<br>2.Details of the task and all bids on the task are displayed<br>3.User selects a bid on the task and clicks Accept Bid<br>4.The bid is accepted and task status is automatically set to assigned<br>5.All other bids on this task are erased and bid list only contains the accepted bid.| 
 | **Exceptions** || 
 | **Includes**| |
 | **Extends** | |
@@ -346,7 +346,7 @@ As a task requester, I want to decline a bid on one of my tasks.
 | **Trigger** |The task requester wants to decline a bid|
 | **PreCondition** |The task requester must have a task|
 | **PostCondition**|The bid will be declined|
-| **Flow** || 
+| **Flow** |1.User selects a task with the status bidded<br>2.Details of the task and all bids on the task are displayed<br>3.User selects a bid on the task and clicks Decline Bid<br>4.The bid is declined and removed from the bid list of the task| 
 | **Exceptions** |1.There are no bids on the task| 
 | **Includes**| |
 | **Extends** | |
