@@ -150,9 +150,9 @@ As a user, I want a profile with a unique username and my contact information.
 | **Extends** | |
 | **Related Artifacts** |  |
 
-### Use Case:  03.02 (Create profile)
+### Use Case:  03.02 (Login)
 
-US 03.01.01
+US 03.02.01
 As a user, I want to be able to login with my username and password.
 
 |  Category | Description |   
