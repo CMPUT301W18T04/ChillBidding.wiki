@@ -257,7 +257,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 | **PreCondition** |1.The task provider should know beforehand which task they want to bid on|
 | **PostCondition**|The task provider will make a bid|
 | **Flow** |1.User clicks on the task they want to bid on<br>2.User goes to Place Bid activity.<br>3.User enters a monetary amount and clicks on Place Bid.| 
-| **Exceptions** || 
+| **Exceptions** |1.The price amount entered isn't a valid number<br>1.1 System displays error to user and prompts for a new amount| 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
