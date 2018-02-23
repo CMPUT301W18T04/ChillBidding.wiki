@@ -6,4 +6,4 @@ https://docs.google.com/drawings/d/1Fttp7Kght0Sp5aQtuz1noNWe30wmw5h9JBb5wMXduW8/
 
 Storyboard:
 https://docs.google.com/drawings/d/1Y-vqVWQwkKOaHQabw_Jbbn4a1mqLVKMSTEyMUh-OCsY/edit
-![](https://docs.google.com/drawings/d/e/2PACX-1vS2SYCEHaPXt67_pgWm1H9moq4xLbDA3I5bSAYJqVH9vIu7lOm9E6Uup-XZsiFBsJeGgJSWcuTH9BzP/pub?w=7056&h=5229)
+![](<img src="https://docs.google.com/drawings/d/e/2PACX-1vS2SYCEHaPXt67_pgWm1H9moq4xLbDA3I5bSAYJqVH9vIu7lOm9E6Uup-XZsiFBsJeGgJSWcuTH9BzP/pub?w=7056&amp;h=5229">)
