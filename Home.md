@@ -16,7 +16,7 @@
 * [Release Planning](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Release-Planning)
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Glossary-and-Information-Sources)
 # Project Part 3
-
+* [UML Diagram](https://github.com/CMPUT301W18T04/AngryBidding/wiki/UML-Diagram)
 # Project Part 4
 
 # Project Part 5
