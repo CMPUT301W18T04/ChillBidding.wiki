@@ -7,5 +7,5 @@ https://docs.google.com/drawings/d/1Fttp7Kght0Sp5aQtuz1noNWe30wmw5h9JBb5wMXduW8/
 Storyboard:
 https://docs.google.com/drawings/d/1Y-vqVWQwkKOaHQabw_Jbbn4a1mqLVKMSTEyMUh-OCsY/edit
 
-**GitHub Does Not Support Images With Large Dimension. See Google Doc Instead**
+**GitHub Does Not Support Images With Large Dimension. See [Google Doc](https://docs.google.com/drawings/d/1Y-vqVWQwkKOaHQabw_Jbbn4a1mqLVKMSTEyMUh-OCsY) instead or [Uncompression Image](cosh.em.slouple.com/CMPUT301/StoryBoard.min.png)**
 ![](http://cosh.em.slouple.com/CMPUT301/StoryBoard.min.png)
