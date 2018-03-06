@@ -11,11 +11,11 @@
 |---|---|---|
 | 2018-02-24 | Login / Sign Up/ UC 03.01 | 2018-03-06 |
 | 2018-03-01 | Add Task UC 01.01 | 2018-03-06 |
-| 2018-03-02 | List Task UC 01.02 |  |
-| 2018-03-03 | Edit Task UC 01.03 |  |
-| 2018-03-03 | Delete Task UC 01.04 |  |
-| 2018-03-07 | Task Detail UC 02.01 |  |
-| 2018-03-08 | Task Status UC 02.02 |  |
+| 2018-03-07 | List Task UC 01.02 |  |
+| 2018-03-07 | Edit Task UC 01.03 |  |
+| 2018-03-10 | Delete Task UC 01.04 |  |
+| 2018-03-11 | Task Detail UC 02.01 |  |
+| 2018-03-08 | Task Status UC 02.02 | 2018-03-06 |
 | 2018-03-13 | Search Task UC 04.01 / UC 04.02 |  |
 | 2018-03-13 | Bid Task UC 05.01 |  |
 | 2018-03-16 | View Bids UC 05.05 |  |
