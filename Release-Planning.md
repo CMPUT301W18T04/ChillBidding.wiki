@@ -9,8 +9,8 @@
 # Part 4
 | Planned Date | Task | Completed Date |
 |---|---|---|
-| 2018-02-24 | Login / Sign Up/ UC 03.01 |  |
-| 2018-03-01 | Add Task UC 01.01 |  |
+| 2018-02-24 | Login / Sign Up/ UC 03.01 | 2018-03-06 |
+| 2018-03-01 | Add Task UC 01.01 | 2018-03-06 |
 | 2018-03-02 | List Task UC 01.02 |  |
 | 2018-03-03 | Edit Task UC 01.03 |  |
 | 2018-03-03 | Delete Task UC 01.04 |  |
