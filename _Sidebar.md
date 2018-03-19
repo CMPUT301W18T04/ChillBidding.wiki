@@ -19,5 +19,5 @@
 * [UML Diagram](https://github.com/CMPUT301W18T04/AngryBidding/wiki/UML-Diagram)
 # Project Part 4
 * [Reuse Statement](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Reuse-Statement)
-# Project Part 5
 * [Release Planning](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Release-Planning)
+# Project Part 5
