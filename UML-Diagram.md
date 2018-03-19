@@ -1,2 +1,3 @@
 UML Diagram:
-![](cosh.em.slouple.com/CMPUT301/UML.png)
+
+![](http://cosh.em.slouple.com/CMPUT301/UML.png)
