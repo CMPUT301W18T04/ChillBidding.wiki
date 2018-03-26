@@ -26,8 +26,8 @@
 
 | Planned Date | Task | Completed Date |
 |---|---|---|
-| 2018-03-24 | List Assigned |  |
-| 2018-03-25 | List Bidded |  |
+| 2018-03-24 | List Assigned | 2018-03-24 |
+| 2018-03-25 | List Bidded | 2018-03-25 |
 | 2018-03-25 | User Profile |  |
 | 2018-03-30 | Done / Not Done |  |
 | 2018-03-31 | Notification |  |
