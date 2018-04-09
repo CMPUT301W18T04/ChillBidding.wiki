@@ -22,3 +22,4 @@
 * [Release Planning](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Release-Planning)
 * [UML Diagram](https://github.com/CMPUT301W18T04/AngryBidding/wiki/UML-Diagram)
 # Project Part 5
+* [Promotion Video](https://github.com/CMPUT301W18T04/AngryBidding/wiki/Application-Promotion-Video)
