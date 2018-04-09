@@ -9,3 +9,4 @@ Third-Part Libraries:
 | Gson | Apache 2.0 | https://github.com/google/gson |
 | Commons IO | Apache 2.0 | https://github.com/apache/commons-io |
 | SLouple Android Library | "Permission to use is granted exclusively to CMPUT301W18T04/AngryBidding" | |
+| OpenStreetMap | Open Database License | https://www.openstreetmap.org/copyright |
