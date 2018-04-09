@@ -1,4 +1,4 @@
-Third-Part Libraries:
+Third-Party Libraries:
 
 | Name | License | URL |
 | ---- | --------| --- |
