@@ -1,3 +1,3 @@
 UML Diagram:
 
-![](https://i.imgur.com/a/51Gy6.png)
+![](https://i.imgur.com/XO5eN1N.jpg)
